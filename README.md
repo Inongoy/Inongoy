@@ -1,4 +1,3 @@
-[![MasterHead](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2s1M2thYTZwcjd0cDd3eGdvaDVkenhmcWF1cjF6c2F3ZnVjNzJ5YyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YmZOBDYBcmWK4/giphy.gif)](https://github.com/Inongoy)
 <h1 align="center">Hi, I'm Innocent Ngoy</h1>
 <h3 align="center">Backend Focused Software Engineering Student Building Scalable Systems</h3>
 
