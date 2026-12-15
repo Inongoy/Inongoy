@@ -13,6 +13,17 @@ At [York Regional Educational Services](https://www.yorkeducation.org/), I build
 - **[CHIP-8 Emulator](https://github.com/Inongoy/CHIP-8_Emulator)** · To understand how a computer runs a program, I implemented all 34 CHIP-8 instructions in C++, from decoding opcodes to drawing sprites on a monochrome display.
 - **[Pokédex AI](https://github.com/Inongoy/Pokedex)** · I built a JavaScript team builder that flags shared weaknesses and scores type coverage. I also experimented with predicting Pokémon types.
 
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Languages | ![Python, TypeScript, JavaScript, C++, C, C#, Java, PHP, R](https://skillicons.dev/icons?i=python,ts,js,cpp,c,cs,java,php,r) |
+| Frontend | ![React, HTML, CSS](https://skillicons.dev/icons?i=react,html,css) |
+| Backend | ![Laravel, Node.js, Express, .NET](https://skillicons.dev/icons?i=laravel,nodejs,express,dotnet) |
+| Databases | ![PostgreSQL, MySQL, SQLite, Supabase](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase) |
+| Data & machine learning | ![scikit-learn, PyTorch](https://skillicons.dev/icons?i=sklearn,pytorch) NumPy · pandas |
+| Tools & infrastructure | ![Git, GitHub Actions, Docker, Linux, AWS](https://skillicons.dev/icons?i=git,githubactions,docker,linux,aws) |
+
 ## Beyond code
 
 I photograph people for [Pursuit Media](https://www.pursuitmedia.ca/) and cover events for Fanshawe's Black Student Club. I also lead marketing for the Fanshawe AI Club and play several instruments.
