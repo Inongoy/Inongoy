@@ -4,7 +4,7 @@
 
 I study Computer Programming and Analysis at Fanshawe College. I build full-stack apps, and I especially enjoy the backend work of designing APIs and figuring out how to organize data.
 
-At [York Regional Educational Services](https://www.yorkeducation.org/), I build and maintain websites for programs and events. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that help the team understand who participates in community programs.
+I build and maintain websites for programs and events. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that show who participates in community programs.
 
 ## What I've built
 
@@ -26,7 +26,7 @@ At [York Regional Educational Services](https://www.yorkeducation.org/), I build
 
 ## Beyond code
 
-I photograph people for [Pursuit Media](https://www.pursuitmedia.ca/) and cover events for Fanshawe's Black Student Club. I also lead marketing for the Fanshawe AI Club and play several instruments.
+I shoot portraits and cover events for Fanshawe's Black Student Club. I also lead marketing for the Fanshawe AI Club and play several instruments.
 
 [Portfolio](https://innocent-ngoy.com) · [LinkedIn](https://www.linkedin.com/in/innocent-ngoy/) · [Email](mailto:innocent.ngoy2004@gmail.com)
 
