@@ -1,78 +1,18 @@
-<h1 align="center">Hi, I'm Innocent Ngoy</h1>
-<h3 align="center">Backend Focused Software Engineering Student Building Scalable Systems</h3>
+# Hi, I'm Innocent Ngoy
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif">
+I study Computer Programming and Analysis at Fanshawe College. I build full-stack apps, and I especially enjoy the backend work of designing APIs and figuring out how to organize data.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=flat" alt="inongoy" />
-</p>
+At [York Regional Educational Services](https://www.yorkeducation.org/), I build and maintain websites for programs and events. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that help the team understand who participates in community programs.
 
-<h3>About Me</h3>
+## What I've built
 
-<p>
-I am a software engineering student studying Computer Programming and Analysis at Fanshawe College, with a Full Stack Web Development certificate from the University of Toronto School of Continuing Studies.
-</p>
+- **[Northstar Finance](https://github.com/Inongoy/personal-finance-api)** · I designed the PostgreSQL database and built a Laravel API that powers a React and TypeScript dashboard for tracking accounts, transactions, and budgets.
+- **[Job Hunt](https://github.com/Inongoy/JobHunt)** · I built a Python desktop app that pulls job postings from four APIs, ranks them by relevance, and lets you filter by distance. It keeps outreach messages on your computer in SQLite.
+- **[CHIP-8 Emulator](https://github.com/Inongoy/CHIP-8_Emulator)** · To understand how a computer runs a program, I implemented all 34 CHIP-8 instructions in C++, from decoding opcodes to drawing sprites on a monochrome display.
+- **[Pokédex AI](https://github.com/Inongoy/Pokedex)** · I built a JavaScript team builder that flags shared weaknesses and scores type coverage. I also experimented with predicting Pokémon types.
 
-<p>
-My primary focus is backend systems, API design, and application architecture. I build full stack applications using React, Node.js, Express, SQL, Java, and C++, applying clean architecture principles and structured problem solving to real world projects.
-</p>
+## Beyond code
 
-<p>
-I am currently strengthening my foundation in C++ and systems level thinking to deepen my understanding of performance, memory management, and core computer science fundamentals.
-</p>
+I photograph people for [Pursuit Media](https://www.pursuitmedia.ca/) and cover events for Fanshawe's Black Student Club. I also lead marketing for the Fanshawe AI Club and play several instruments.
 
-<p>
-I am actively seeking a software engineering internship where I can contribute to production level systems, collaborate within a strong engineering team, and continue developing as a backend oriented engineer.
-</p>
-
-<h3>Core Interests</h3>
-
-<ul>
-  <li>Backend development and API architecture</li>
-  <li>Database design and system logic</li>
-  <li>Scalable application structure</li>
-  <li>Clean and maintainable code</li>
-</ul>
-
-<p>
-Outside of software development, I enjoy photography and music. I play multiple instruments and value creativity as much as structured engineering.
-</p>
-
-
-Let's connect: innocent.ngoy2004@gmail.com
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/Inongoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="inongoy" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/innocent-ngoy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="innocent ngoy" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/23140491/innocent-ngoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="inongoy" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/inongoy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="inongoy" height="30" width="40" /></a>
-</p>
-
-
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/python/" target="_blank" rel="noreferrer"> <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://jekyllrb.com/" target="_blank" rel="noreferrer"> <img src="https://github.com/devicons/devicon/blob/master/icons/jekyll/jekyll-original.svg" alt="" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> </p>
-
-
-
-
-#
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=inongoy&show_icons=true&locale=en&layout=compact" alt="inongoy" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=inongoy&show_icons=true&locale=en" alt="inongoy" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=inongoy&" alt="inongoy" /></p>
-
-#
-
-# Journey
-
-<p>My journey into Software Engineering began in late December 2019, just before the world changed with the onset of the COVID-19 pandemic. It all started when my older brother encouraged me to explore web development, offering to support me financially if I completed Harvard's free online Web Development Bootcamp. Intrigued by the challenge, I dove headfirst into learning, dedicating countless hours to understanding the art and science of coding.</p>
-<p>By the time I completed the program, I had discovered a deep passion for Software Engineering. What started as a casual exploration quickly became a career-defining pursuit. Inspired by my early success, I have since dedicated myself to mastering Software Engineering and broadening my knowledge across various fields in computer science. That initial decision not only shaped my technical skills but also solidified my commitment to lifelong learning and innovation in the tech industry.</p>
-
-#
-# Portfolio
-
-Here is my portfolio: <a href="https://inongoy.github.io/portfolio/">Professional Portfolio</a>
+[Portfolio](https://innocent-ngoy.com) · [LinkedIn](https://www.linkedin.com/in/innocent-ngoy/) · [Email](mailto:innocent.ngoy2004@gmail.com)
