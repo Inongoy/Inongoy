@@ -1,5 +1,7 @@
 # Hi, I'm Innocent Ngoy
 
+![Profile views](https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=flat)
+
 I study Computer Programming and Analysis at Fanshawe College. I build full-stack apps, and I especially enjoy the backend work of designing APIs and figuring out how to organize data.
 
 At [York Regional Educational Services](https://www.yorkeducation.org/), I build and maintain websites for programs and events. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that help the team understand who participates in community programs.
@@ -16,3 +18,10 @@ At [York Regional Educational Services](https://www.yorkeducation.org/), I build
 I photograph people for [Pursuit Media](https://www.pursuitmedia.ca/) and cover events for Fanshawe's Black Student Club. I also lead marketing for the Fanshawe AI Club and play several instruments.
 
 [Portfolio](https://innocent-ngoy.com) · [LinkedIn](https://www.linkedin.com/in/innocent-ngoy/) · [Email](mailto:innocent.ngoy2004@gmail.com)
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=inongoy&show_icons=true&locale=en)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs?username=inongoy&show_icons=true&locale=en&layout=compact)
+
+![Contribution streak](https://streak-stats.demolab.com/?user=inongoy)
