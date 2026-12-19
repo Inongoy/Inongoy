@@ -1,6 +1,6 @@
 # Hi, I'm Innocent Ngoy
 
-![Profile views](https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=
+![Profile views](https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=flat)
 
 I study Computer Programming and Analysis at Fanshawe, and I’m building toward systems design engineering, with interests in biomedical devices and mechatronics.
 
@@ -16,7 +16,7 @@ GitHub (https://github.com/Inongoy) is where I share what I’m building. Outsid
 ## What I've built
 
 - **[Northstar Finance](https://github.com/Inongoy/personal-finance-api)** · I designed the PostgreSQL database and built a Laravel API that powers a React and TypeScript dashboard for tracking accounts, transactions, and budgets.
-- **[Job Hunt](https://github.com/Inongoy/JobHunt)** · I built a Python desktop app that pulls job postings from four APIs, ranks them by relevance, and lets you filter by distance. It keeps outreach messages on your computer in SQLite.
+- **[Job Hunt](https://innocent-ngoy.com/projects/jobhunt-preview.svg)** · I built a Python desktop app that pulls job postings from four APIs, ranks them by relevance, and lets you filter by distance. It keeps outreach messages on your computer in SQLite.
 - **[CHIP-8 Emulator](https://github.com/Inongoy/CHIP-8_Emulator)** · To understand how a computer runs a program, I implemented all 34 CHIP-8 instructions in C++, from decoding opcodes to drawing sprites on a monochrome display.
 - **[Pokédex AI](https://github.com/Inongoy/Pokedex)** · I built a JavaScript team builder that flags shared weaknesses and scores type coverage. I also experimented with predicting Pokémon types.
 
