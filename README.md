@@ -1,10 +1,15 @@
 # Hi, I'm Innocent Ngoy
 
-![Profile views](https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=inongoy&label=Profile%20views&color=0e75b6&style=
 
-I study Computer Programming and Analysis at Fanshawe College. I build full-stack apps, and I especially enjoy the backend work of designing APIs and figuring out how to organize data.
+I study Computer Programming and Analysis at Fanshawe, and I’m building toward systems design engineering, with interests in biomedical devices and mechatronics.
 
-I build and maintain websites for programs and events. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that show who participates in community programs.
+At YRES, I build and maintain websites and databases. I also used Python, R, and SQL to turn more than 2,000 survey responses into dashboards that show who participates in community programs.
+
+My recent projects span full-stack development and low-level systems. For Northstar Finance, I designed a PostgreSQL database and built the Laravel API behind a React and TypeScript dashboard for tracking accounts, transactions, and budgets. To understand how computers execute instructions, I built a CHIP-8 emulator in C++ that decodes instructions and draws sprites on a simulated display.
+
+GitHub (https://github.com/Inongoy) is where I share what I’m building. Outside of programming, I shoot portraits and events, and I built my own portfolio site (https://innocent-ngoy.com/) to showcase my photography and freelance work.
+
 
 ## What I've built
 
