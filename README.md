@@ -8,6 +8,8 @@ At YRES, I build and maintain websites and databases. I also used Python, R, and
 
 My recent projects span full-stack development and low-level systems. For Northstar Finance, I designed a PostgreSQL database and built the Laravel API behind a React and TypeScript dashboard for tracking accounts, transactions, and budgets. To understand how computers execute instructions, I built a CHIP-8 emulator in C++ that decodes instructions and draws sprites on a simulated display.
 
+Obsessed with learning and being better than I was yesterday. :)
+
 GitHub (https://github.com/Inongoy) is where I share what I’m building. Outside of programming, I shoot portraits and events, and I built my own portfolio site (https://innocent-ngoy.com/) to showcase my photography and freelance work.
 
 
