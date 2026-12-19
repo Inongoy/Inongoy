@@ -10,7 +10,7 @@ My recent projects span full-stack development and low-level systems. For Norths
 
 Obsessed with learning and being better than I was yesterday. :)
 
-GitHub (https://github.com/Inongoy) is where I share what I’m building. Outside of programming, I shoot portraits and events, and I built my own portfolio site (https://innocent-ngoy.com/) to showcase my photography and freelance work.
+[GitHub](https://github.com/Inongoy) is where I share what I’m building. Outside of programming, I shoot portraits and events, and I built my own [portfolio site](https://innocent-ngoy.com/) to showcase my photography and freelance work.
 
 
 ## What I've built
